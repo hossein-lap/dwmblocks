@@ -41,3 +41,4 @@ config.h
 *.gz
 *.xz
 
+.session.vim
